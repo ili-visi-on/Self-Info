@@ -1,0 +1,50 @@
+html{
+    font-size: 16px;
+}
+.press-start-2p-regular {
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    margin: 0;
+    font-family: "Press Start 2P", system-ui;
+    background-image: url('./pics/blueprintt.avif');
+}
+.logo{
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+.actions{
+    display: flex;
+    justify-content: space-evenly;
+     gap: 4rem;
+}
+.action-btn{
+    width: 8rem;
+    height: 2rem;
+    border: 2px solid #000;
+    border-radius: 10%;
+    background: transparent;
+    cursor: pointer;
+    font-family: "Press Start 2P", system-ui;
+}
+.imga{
+    width: 100px;
+}
+button.action-btn:hover{
+    background: #dddddd;
+    transition: 0.3s;
+}

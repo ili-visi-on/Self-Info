@@ -1,0 +1,37 @@
+.top-bar {
+  display: flex;
+  align-items: center;
+   justify-content: space-evenly; 
+  padding: 10px 20px;
+  background: #fff;
+  height: 80px;
+}
+
+.avatar-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background: #222;
+  cursor: wait;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 128px;
+}
+
+.action-btn {
+  width: 40px;
+  height: 20px;
+  border: 2px solid #000;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* чуть жизни */
+.action-btn:hover {
+  background: #000;
+}
